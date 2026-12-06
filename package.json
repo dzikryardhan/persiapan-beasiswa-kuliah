@@ -1,0 +1,14 @@
+{
+  "name": "persiapan-beasiswa-kuliah",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Persiapan Beasiswa Kuliah: TOEFL, jalur beasiswa S2 Ilmu Komunikasi, bank wawancara, dokumen. Cloudflare Workers + D1.",
+  "scripts": {
+    "dev": "wrangler dev --local",
+    "deploy": "wrangler deploy",
+    "smoke": "node scripts/smoke.mjs"
+  },
+  "devDependencies": {
+    "wrangler": "^4.0.0"
+  }
+}

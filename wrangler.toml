@@ -1,0 +1,14 @@
+name = "persiapan-beasiswa-kuliah"
+main = "worker/index.ts"
+compatibility_date = "2025-01-01"
+
+[assets]
+directory = "./public"
+binding = "ASSETS"
+not_found_handling = "single-page-application"
+run_worker_first = ["/api/*"]
+
+[[d1_databases]]
+binding = "DB"
+database_name = "persiapan-beasiswa-kuliah"
+database_id = "a3e386f7-0cd6-47b8-a568-d38ff48e8828"
